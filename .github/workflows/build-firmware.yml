@@ -45,13 +45,6 @@ jobs:
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
           echo "tag=diy-$VERSION" >> "$GITHUB_OUTPUT"
 
-      - name: Upload workflow artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: firmware-diy-ra01h-devkit-${{ steps.version.outputs.version }}
-          path: dist/${{ steps.version.outputs.version }}
-          retention-days: 14
-
       - name: Publish GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
