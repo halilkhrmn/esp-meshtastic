@@ -1,0 +1,78 @@
+{
+  "version": "2.7.26.54e0d8d",
+  "build_epoch": 1797973200,
+  "platformioTarget": "diy-ra01h-devkit",
+  "mcu": "esp32",
+  "repo": "meshtastic/firmware",
+  "files": [
+    {
+      "name": "firmware-diy-ra01h-devkit-2.7.26.54e0d8d.elf",
+      "md5": "63861ebabfd18bbec7fe7b7e203c3b33",
+      "bytes": 19791248
+    },
+    {
+      "name": "firmware-diy-ra01h-devkit-2.7.26.54e0d8d.bin",
+      "md5": "52542dbada691629ef0f964ce455f2a5",
+      "bytes": 2124800,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-diy-ra01h-devkit-2.7.26.54e0d8d.factory.bin",
+      "md5": "6fd1e22e86768d466c81db3b0db4e656",
+      "bytes": 2190336
+    },
+    {
+      "name": "littlefs-diy-ra01h-devkit-2.7.26.54e0d8d.bin",
+      "md5": "5880a4cbf8536456797ee1ce1c200e12",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "architecture": "esp32",
+  "displayName": "diy-ra01h-devkit",
+  "activelySupported": false
+}

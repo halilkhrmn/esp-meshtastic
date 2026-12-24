@@ -1,0 +1,25 @@
+# Local upstream checkout and build artifacts
+.build/
+dist/
+.venv/
+.local/
+firmware/.pio/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+
+# Legacy development helpers
+build.log
+durum.sh
+
+# Editor / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+*~
+*.swp
+__pycache__/
+*.pyc

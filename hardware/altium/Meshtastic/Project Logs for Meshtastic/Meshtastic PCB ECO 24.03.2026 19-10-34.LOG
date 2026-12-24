@@ -1,0 +1,32 @@
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=VCC Pin=D1-2
+Added Pin To Net: NetName=IO0 Pin=M1-5
+Added Pin To Net: NetName=IO0 Pin=P1-9
+Added Net: Name=IO0
+Added Pin To Net: NetName=IO1 Pin=M1-6
+Added Pin To Net: NetName=IO1 Pin=P1-7
+Added Net: Name=IO1
+Added Pin To Net: NetName=IO2 Pin=M1-7
+Added Pin To Net: NetName=IO2 Pin=P1-6
+Added Net: Name=IO2
+Added Pin To Net: NetName=LCD_SCK Pin=D1-3
+Added Pin To Net: NetName=LCD_SCK Pin=P2-2
+Added Net: Name=LCD_SCK
+Added Pin To Net: NetName=LCS_SDA Pin=D1-4
+Added Pin To Net: NetName=LCS_SDA Pin=P2-5
+Added Net: Name=LCS_SDA
+Added Pin To Net: NetName=MISO Pin=M1-13
+Added Pin To Net: NetName=MISO Pin=P2-6
+Added Net: Name=MISO
+Added Pin To Net: NetName=MOSI Pin=M1-14
+Added Pin To Net: NetName=MOSI Pin=P1-10
+Added Net: Name=MOSI
+Added Pin To Net: NetName=NSS Pin=M1-15
+Added Pin To Net: NetName=NSS Pin=P2-7
+Added Net: Name=NSS
+Added Pin To Net: NetName=RST Pin=M1-4
+Added Pin To Net: NetName=RST Pin=P2-1
+Added Net: Name=RST
+Added Pin To Net: NetName=SCK Pin=M1-12
+Added Pin To Net: NetName=SCK Pin=P2-8
+Added Net: Name=SCK

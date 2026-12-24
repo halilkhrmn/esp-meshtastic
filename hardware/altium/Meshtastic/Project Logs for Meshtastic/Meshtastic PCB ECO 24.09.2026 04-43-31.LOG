@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=DIO4 Pin=M1-10
+Added Net: Name=DIO4
+Added Pin To Net: NetName=DIO5 Pin=M1-11
+Added Net: Name=DIO5
+Added Pin To Net: NetName=IO3 Pin=M1-8
+Added Net: Name=IO3

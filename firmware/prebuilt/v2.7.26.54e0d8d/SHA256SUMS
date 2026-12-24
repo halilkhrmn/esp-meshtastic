@@ -1,0 +1,6 @@
+7a83ce43148413d187398887aced0d6fb44e310d0111472db5494b9e84e9292d  device-install.sh
+9d130ec9afbccfbf3084faecef1e39d3d665baeafb32a821579362f63c8e2e6a  device-update.sh
+1ffdfe57ae023b6969df07cb092bb28de6c233944589becfbbdc83821021cfbe  firmware-diy-ra01h-devkit-2.7.26.54e0d8d.bin
+d2ab4fbdbd91f938081c391e6b11f8e401b8e1409ecb0ca700fddbea5087e663  firmware-diy-ra01h-devkit-2.7.26.54e0d8d.factory.bin
+8f44769dfc2216c5af8f3839e5665e796ac5b9f05d9855b319e24ade7a673db7  firmware-diy-ra01h-devkit-2.7.26.54e0d8d.mt.json
+977e33eda0520cc66afc420e6f191fd73b43ae7e7bac6d5c0a9b74640bab867f  littlefs-diy-ra01h-devkit-2.7.26.54e0d8d.bin

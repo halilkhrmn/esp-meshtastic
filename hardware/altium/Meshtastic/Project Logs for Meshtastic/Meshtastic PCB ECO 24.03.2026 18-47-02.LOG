@@ -1,0 +1,24 @@
+Added Component: Designator=BT(BAT_BH-18650-PC)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "MPD _Memory"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "BH-18650-PC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "DFN-8 Memory Protection Devices"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BH-18650-PC/MPD%20%28Memory%20Protection%20Devices%29/view-part/779074/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=J1-2
+Added Pin To Net: NetName=GND Pin=J1-3
+Added Pin To Net: NetName=GND Pin=J1-4
+Added Pin To Net: NetName=GND Pin=J1-5
+Added Pin To Net: NetName=GND Pin=M1-2
+Added Pin To Net: NetName=GND Pin=M1-9
+Added Pin To Net: NetName=GND Pin=M1-16
+Added Pin To Net: NetName=ANT Pin=J1-1
+Added Pin To Net: NetName=ANT Pin=M1-1
+Added Net: Name=ANT
+Added Pin To Net: NetName=VCC Pin=M1-3
+Added Pin To Net: NetName=VCC Pin=P2-15
+Added Net: Name=VCC
+Added Member To Class: ClassName=Meshtastic Member=Component BT BH-18650-PC
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1

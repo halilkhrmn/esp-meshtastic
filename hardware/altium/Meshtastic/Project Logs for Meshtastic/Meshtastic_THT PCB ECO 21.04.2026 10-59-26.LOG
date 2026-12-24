@@ -1,0 +1,11 @@
+Added Pin To Net: NetName=GND Pin=M3-1
+Added Pin To Net: NetName=VCC Pin=M3-2
+Added Pin To Net: NetName=RST Pin=M3-3
+Added Pin To Net: NetName=IO0 Pin=M3-4
+Added Pin To Net: NetName=IO1 Pin=M3-5
+Added Pin To Net: NetName=IO2 Pin=M3-6
+Added Pin To Net: NetName=GND Pin=M3-8
+Added Pin To Net: NetName=SCK Pin=M3-11
+Added Pin To Net: NetName=MISO Pin=M3-12
+Added Pin To Net: NetName=MOSI Pin=M3-13
+Added Pin To Net: NetName=NSS Pin=M3-14

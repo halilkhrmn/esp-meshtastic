@@ -1,0 +1,68 @@
+name: Build custom firmware
+
+on:
+  schedule:
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+    inputs:
+      upstream_ref:
+        description: 'meshtastic/firmware branch, tag or commit'
+        required: true
+        default: 'develop'
+  push:
+    branches: [main]
+    paths:
+      - 'firmware/variants/**'
+      - 'scripts/build-firmware.sh'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install PlatformIO
+        run: pip install -U platformio
+
+      - name: Resolve upstream ref
+        id: ref
+        run: echo "ref=${{ github.event.inputs.upstream_ref || 'develop' }}" >> "$GITHUB_OUTPUT"
+
+      - name: Build custom variant
+        run: ./scripts/build-firmware.sh "${{ steps.ref.outputs.ref }}"
+
+      - name: Read version
+        id: version
+        run: |
+          VERSION="$(cat dist/version.txt)"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=diy-$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: firmware-diy-ra01h-devkit-${{ steps.version.outputs.version }}
+          path: dist/${{ steps.version.outputs.version }}
+          retention-days: 14
+
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+          VERSION: ${{ steps.version.outputs.version }}
+          REF: ${{ steps.ref.outputs.ref }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; skipping publish."
+            exit 0
+          fi
+          gh release create "$TAG" "dist/$VERSION"/* \
+            --title "DIY Meshtastic $VERSION" \
+            --notes "Automated build from upstream \`meshtastic/firmware\` (\`$REF\`) with custom variant \`diy-ra01h-devkit\` (ESP32 + Ra-01H + 0.96\" OLED)."

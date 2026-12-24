@@ -1,0 +1,2 @@
+Change Component Designator: OldDesignator=M1 NewDesignator=M2
+Added Member To Class: ClassName=Meshtastic Member=Component M2 ESP32 Module Type C CH340

@@ -1,0 +1,10 @@
+Added Pin To Net: NetName=RST Pin=DEV1-18
+Added Pin To Net: NetName=IO0 Pin=DEV1-19
+Added Pin To Net: NetName=GPIO26 Pin=DEV1-9
+Added Net: Name=GPIO26
+Added Pin To Net: NetName=GPIO27 Pin=DEV1-10
+Added Net: Name=GPIO27
+Added Pin To Net: NetName=GPIO32 Pin=DEV1-6
+Added Net: Name=GPIO32
+Added Pin To Net: NetName=GPIO33 Pin=DEV1-7
+Added Net: Name=GPIO33

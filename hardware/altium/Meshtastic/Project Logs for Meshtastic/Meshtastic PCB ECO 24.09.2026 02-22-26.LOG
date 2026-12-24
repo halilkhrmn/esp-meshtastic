@@ -1,0 +1,63 @@
+Removed Pin From Net: NetName=ANT Pin=C1-1
+Removed Pin From Net: NetName=GND Pin=M1-2
+Removed Member From Class: ClassName=Meshtastic Member=C1
+Added Component: Designator=DEV1(ESP32 DevKit)
+Added Component: Designator=J1(60311002114501)
+Add component (AddParameter): Name = "Category"; Value = "Coaxial Connector"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Center Contact Diameter"; Value = "1.27mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Website Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://www.we-online.com/redexpert/article/60311002114501?ad"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "Datasheet Link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://www.we-online.com/redexpert/spec/60311002114501?ad"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Connector Type"; Value = "SMA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Frequency Range"; Value = "DC~18GHz"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Gender"; Value = "Jack"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Wurth Elektronik"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "60311002114501"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Match Code"; Value = "WR-SMA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mount"; Value = "Through Hole"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature Max"; Value = "165degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature Min"; Value = "-65degC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Orientation"; Value = "Right Angle"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Tray"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Impedance"; Value = "50ohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Interface Type"; Value = "MIL-STD-348"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=EN Pin=DEV1-1
+Added Pin To Net: NetName=GPIO36 Pin=DEV1-2
+Added Pin To Net: NetName=GPIO39 Pin=DEV1-3
+Added Pin To Net: NetName=GPIO34 Pin=DEV1-4
+Added Pin To Net: NetName=GPIO35 Pin=DEV1-5
+Added Pin To Net: NetName=IO2 Pin=DEV1-6
+Added Pin To Net: NetName=IO1 Pin=DEV1-7
+Added Pin To Net: NetName=GPIO25 Pin=DEV1-8
+Added Pin To Net: NetName=IO0 Pin=DEV1-9
+Added Pin To Net: NetName=MOSI Pin=DEV1-10
+Added Pin To Net: NetName=GPIO14 Pin=DEV1-11
+Added Pin To Net: NetName=GPIO12 Pin=DEV1-12
+Added Pin To Net: NetName=GPIO13 Pin=DEV1-13
+Added Pin To Net: NetName=GND Pin=DEV1-14
+Added Pin To Net: NetName=VIN Pin=DEV1-15
+Added Pin To Net: NetName=VCC Pin=DEV1-16
+Added Pin To Net: NetName=GND Pin=DEV1-17
+Added Pin To Net: NetName=GPIO15 Pin=DEV1-18
+Added Pin To Net: NetName=GPIO2 Pin=DEV1-19
+Added Pin To Net: NetName=GPIO4 Pin=DEV1-20
+Added Pin To Net: NetName=GPIO16 Pin=DEV1-21
+Added Pin To Net: NetName=GPIO17 Pin=DEV1-22
+Added Pin To Net: NetName=SCK Pin=DEV1-23
+Added Pin To Net: NetName=NSS Pin=DEV1-24
+Added Pin To Net: NetName=MISO Pin=DEV1-25
+Added Pin To Net: NetName=LCD_SDA Pin=DEV1-26
+Added Pin To Net: NetName=GPIO3 Pin=DEV1-27
+Added Pin To Net: NetName=GPIO1 Pin=DEV1-28
+Added Pin To Net: NetName=LCD_SCK Pin=DEV1-29
+Added Pin To Net: NetName=RST Pin=DEV1-30
+Added Pin To Net: NetName=ANT Pin=J1-1
+Added Pin To Net: NetName=NetJ1_2 Pin=J1-2
+Added Pin To Net: NetName=NetJ1_2 Pin=J1-3
+Added Pin To Net: NetName=NetJ1_2 Pin=J1-4
+Added Pin To Net: NetName=NetJ1_2 Pin=J1-5
+Added Pin To Net: NetName=NetJ1_2 Pin=M1-2
+Added Net: Name=NetJ1_2
+Added Member To Class: ClassName=Meshtastic Member=Component DEV1 ESP32 Module Type C CH340
+Added Member To Class: ClassName=Meshtastic Member=Component J1 60311002114501

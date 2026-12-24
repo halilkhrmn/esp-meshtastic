@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=VCC Pin=D1-2
+Added Pin To Net: NetName=LCD_SCK Pin=D1-3
+Added Pin To Net: NetName=LCD_SDA Pin=D1-4
+Added Member To Class: ClassName=Meshtastic Member=Component D1 SS1306 0.96 Inches OLED

@@ -1,0 +1,16 @@
+Added Component: Designator=M3(RA01H_THT)
+Added Pin To Net: NetName=ANT Pin=M1-1
+Added Pin To Net: NetName=GND Pin=M1-2
+Added Pin To Net: NetName=VCC Pin=M1-3
+Added Pin To Net: NetName=RST Pin=M1-4
+Added Pin To Net: NetName=IO0 Pin=M1-5
+Added Pin To Net: NetName=IO1 Pin=M1-6
+Added Pin To Net: NetName=IO2 Pin=M1-7
+Added Pin To Net: NetName=GND Pin=M1-9
+Added Pin To Net: NetName=SCK Pin=M1-12
+Added Pin To Net: NetName=MISO Pin=M1-13
+Added Pin To Net: NetName=MOSI Pin=M1-14
+Added Pin To Net: NetName=NSS Pin=M1-15
+Added Pin To Net: NetName=GND Pin=M1-16
+Added Member To Class: ClassName=Meshtastic Member=Component M1 RA-01H
+Added Member To Class: ClassName=Meshtastic Member=Component M3 RA-01H-THT
