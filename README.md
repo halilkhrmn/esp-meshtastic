@@ -35,6 +35,19 @@ and radio configuration for this board.
 The board shows up in the Meshtastic app as a custom ESP32 device and displays
 the standard Meshtastic UI on its OLED.
 
+## Roadmap
+
+See [ROADMAP.md](ROADMAP.md) for the full list. Current snapshot:
+
+- [x] Custom PCB, prototype assembly and pinout verification
+- [x] Custom `diy-ra01h-devkit` Meshtastic variant + prebuilt firmware
+- [x] Daily automated builds against upstream Meshtastic firmware
+- [ ] Battery & power circuit (cell, charger/protection, 3.3 V supply, battery sense)
+- [ ] Antenna (mount/install an antenna on the prepared antenna spot)
+- [ ] 3D-printed enclosure (USB-C, OLED, button and antenna cutouts)
+- [ ] Power switch / extra controls, power & range testing
+- [ ] Rev 2 PCB and final BOM/assembly documentation
+
 ## Photo Gallery
 
 | PCB | Assembled |
