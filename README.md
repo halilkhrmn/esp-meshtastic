@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/node-top.jpg" alt="Assembled ESP32 + Ra-01H Meshtastic node" width="360">
+  <img src="docs/images/node-working.jpg" alt="Working ESP32 + Ra-01H Meshtastic node with OLED" width="360">
 </p>
 
 <h1 align="center">ESP-Meshtastic — DIY LoRa Mesh Node</h1>
