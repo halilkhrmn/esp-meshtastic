@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/node-working.jpg" alt="Working ESP32 + Ra-01H Meshtastic node with OLED" width="360">
+  <img src="docs/images/node-top.jpg" alt="Assembled ESP32 + Ra-01H Meshtastic node" width="360">
 </p>
 
 <h1 align="center">ESP-Meshtastic — DIY LoRa Mesh Node</h1>
@@ -41,13 +41,9 @@ the standard Meshtastic UI on its OLED.
 | :---: | :---: |
 | <img src="docs/images/pcb-front.jpg" alt="Bare custom PCB front" width="380"> | <img src="docs/images/node-top.jpg" alt="Assembled node top view" width="380"> |
 
-| Hand-held node | Two nodes |
+| Two nodes | PCB batch |
 | :---: | :---: |
-| <img src="docs/images/node-hand.jpg" alt="Assembled node held in hand" width="380"> | <img src="docs/images/pair-nodes.jpg" alt="Two assembled Meshtastic nodes" width="380"> |
-
-| PCB batch | Running Meshtastic UI |
-| :---: | :---: |
-| <img src="docs/images/pcb-batch.jpg" alt="Batch of bare PCBs" width="380"> | <img src="docs/images/node-working.jpg" alt="Node running Meshtastic on OLED" width="380"> |
+| <img src="docs/images/pair-nodes.jpg" alt="Two assembled Meshtastic nodes" width="380"> | <img src="docs/images/pcb-batch.jpg" alt="Batch of bare PCBs" width="380"> |
 
 ## Pinout
 
